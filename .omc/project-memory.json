@@ -1,0 +1,394 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1778488515262,
+  "projectRoot": "C:\\Users\\talls\\Desktop\\claude-demo",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "next",
+        "version": "15.2.0",
+        "category": "fullstack"
+      },
+      {
+        "name": "react",
+        "version": "19.0.0",
+        "category": "frontend"
+      },
+      {
+        "name": "react-dom",
+        "version": "19.0.0",
+        "category": "frontend"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "lintCommand": "npm run lint",
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "next dev",
+      "build": "next build",
+      "start": "next start",
+      "lint": "next lint",
+      "lint:fix": "next lint --fix",
+      "type-check": "tsc --noEmit",
+      "format": "prettier --write .",
+      "format:check": "prettier --check ."
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": "ES modules",
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "app",
+      "components",
+      "lib"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "app": {
+      "path": "app",
+      "purpose": "Application code",
+      "fileCount": 3,
+      "lastAccessed": 1778488515190,
+      "keyFiles": [
+        "globals.css",
+        "layout.tsx",
+        "page.tsx"
+      ]
+    },
+    "components": {
+      "path": "components",
+      "purpose": "UI components",
+      "fileCount": 0,
+      "lastAccessed": 1778488515212,
+      "keyFiles": []
+    },
+    "lib": {
+      "path": "lib",
+      "purpose": "Library code",
+      "fileCount": 1,
+      "lastAccessed": 1778488515213,
+      "keyFiles": [
+        "mock-data.ts"
+      ]
+    },
+    "types": {
+      "path": "types",
+      "purpose": "Type definitions",
+      "fileCount": 1,
+      "lastAccessed": 1778488515213,
+      "keyFiles": [
+        "index.ts"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "",
+      "accessCount": 32,
+      "lastAccessed": 1778491658820,
+      "type": "directory"
+    },
+    {
+      "path": "store\\cartStore.ts",
+      "accessCount": 10,
+      "lastAccessed": 1778491652341,
+      "type": "file"
+    },
+    {
+      "path": "types\\index.ts",
+      "accessCount": 7,
+      "lastAccessed": 1778491652535,
+      "type": "file"
+    },
+    {
+      "path": "components\\product\\ProductDetail.tsx",
+      "accessCount": 6,
+      "lastAccessed": 1778491664866,
+      "type": "file"
+    },
+    {
+      "path": "components\\product\\ProductCard.tsx",
+      "accessCount": 5,
+      "lastAccessed": 1778491664491,
+      "type": "file"
+    },
+    {
+      "path": "components\\cart\\CartView.tsx",
+      "accessCount": 5,
+      "lastAccessed": 1778491871125,
+      "type": "file"
+    },
+    {
+      "path": "lib\\mock-data.ts",
+      "accessCount": 4,
+      "lastAccessed": 1778491479845,
+      "type": "file"
+    },
+    {
+      "path": "app\\page.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1778491480639,
+      "type": "file"
+    },
+    {
+      "path": "app\\products\\[id]\\page.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1778491488638,
+      "type": "file"
+    },
+    {
+      "path": "components\\cart\\CartItem.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1778491860467,
+      "type": "file"
+    },
+    {
+      "path": "CLAUDE.md",
+      "accessCount": 3,
+      "lastAccessed": 1778490777842,
+      "type": "file"
+    },
+    {
+      "path": "app\\layout.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778491480255,
+      "type": "file"
+    },
+    {
+      "path": "components\\layout\\Header.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778491482613,
+      "type": "file"
+    },
+    {
+      "path": "components\\layout\\Footer.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778491483250,
+      "type": "file"
+    },
+    {
+      "path": "app\\products\\[id]\\loading.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778491487988,
+      "type": "file"
+    },
+    {
+      "path": "app\\products\\[id]\\error.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778491488425,
+      "type": "file"
+    },
+    {
+      "path": "_workspace\\plan.md",
+      "accessCount": 2,
+      "lastAccessed": 1778491459243,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 2,
+      "lastAccessed": 1778491470249,
+      "type": "file"
+    },
+    {
+      "path": "_workspace\\impl-result.md",
+      "accessCount": 2,
+      "lastAccessed": 1778491643943,
+      "type": "file"
+    },
+    {
+      "path": "lib\\format.ts",
+      "accessCount": 2,
+      "lastAccessed": 1778491647306,
+      "type": "file"
+    },
+    {
+      "path": "components\\ui\\QuantityStepper.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1778491648044,
+      "type": "file"
+    },
+    {
+      "path": "components\\cart\\EmptyCart.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1778491648470,
+      "type": "file"
+    },
+    {
+      "path": "components\\cart\\CartItemList.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1778491649656,
+      "type": "file"
+    },
+    {
+      "path": "components\\cart\\CartSummary.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1778491650037,
+      "type": "file"
+    },
+    {
+      "path": "app\\cart\\page.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1778491650792,
+      "type": "file"
+    },
+    {
+      "path": "app\\cart\\loading.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1778491651499,
+      "type": "file"
+    },
+    {
+      "path": "app\\cart\\error.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1778491651937,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\rules\\code-principles.md",
+      "accessCount": 1,
+      "lastAccessed": 1778488583161,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\rules\\components.md",
+      "accessCount": 1,
+      "lastAccessed": 1778488583465,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\rules\\typescript.md",
+      "accessCount": 1,
+      "lastAccessed": 1778488583777,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\rules\\state-management.md",
+      "accessCount": 1,
+      "lastAccessed": 1778488584079,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\rules\\api-routes.md",
+      "accessCount": 1,
+      "lastAccessed": 1778488584318,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\rules\\cart.md",
+      "accessCount": 1,
+      "lastAccessed": 1778488584379,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\rules\\forbidden.md",
+      "accessCount": 1,
+      "lastAccessed": 1778488587232,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\rules\\checklist.md",
+      "accessCount": 1,
+      "lastAccessed": 1778488587285,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\settings.json",
+      "accessCount": 1,
+      "lastAccessed": 1778488587799,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\agents\\senior-code-reviewer.md",
+      "accessCount": 1,
+      "lastAccessed": 1778489536002,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\agents\\shop-planner.md",
+      "accessCount": 1,
+      "lastAccessed": 1778490675148,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\agents\\shop-implementer.md",
+      "accessCount": 1,
+      "lastAccessed": 1778490687660,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\skills\\shop-plan\\SKILL.md",
+      "accessCount": 1,
+      "lastAccessed": 1778490702661,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\skills\\shop-implement\\SKILL.md",
+      "accessCount": 1,
+      "lastAccessed": 1778490715944,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.json",
+      "accessCount": 1,
+      "lastAccessed": 1778491470704,
+      "type": "file"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "accessCount": 1,
+      "lastAccessed": 1778491470938,
+      "type": "file"
+    },
+    {
+      "path": "app\\globals.css",
+      "accessCount": 1,
+      "lastAccessed": 1778491481040,
+      "type": "file"
+    },
+    {
+      "path": "_workspace",
+      "accessCount": 1,
+      "lastAccessed": 1778491659795,
+      "type": "directory"
+    },
+    {
+      "path": "_workspace\\review-result.md",
+      "accessCount": 1,
+      "lastAccessed": 1778491850505,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

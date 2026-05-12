@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+     "allow": [
+      "Read", "Edit", "Write", "Glob", "Grep",
+      "Bash(ls:*)", "Bash(cd:*)", "Bash(cat:*)",
+      "Bash(cp:*)", "Bash(mv:*)", "Bash(mkdir:*)",
+      "Bash(curl:*)", "Bash(npx:*)"
+    ],
+    "deny": [
+      "Bash(rmdir:*)", "Bash(shutdown:*),Bash(rm:*)"
+    ]
+
+  },
+  "hooks": {
+    "PostToolUse": [{
+      "matcher": "Edit|Write",
+      "hooks": [{ "type": "command",
+        "command": "node .claude/hooks/prettier-format.js"
+      }]
+    }]
+  }
+
+}
+
